@@ -4,7 +4,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ config('app.name', 'Laravel') }}</title>
+    <title>{{ config('app.name', 'Sra. del Cobre') }}</title>
+    <meta name="description"
+        content="Servicios funerarios integrales en León, Guanajuato. Atención 24/7, velación, cremación, previsión funeraria y servicios para mascotas.">
+    <link rel="canonical" href="{{ url()->current() }}">
     @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     @endif
@@ -13,17 +16,17 @@
 <body class="p-0 m-0 font-lexend">
     <header class="sticky top-0 z-50 w-full">
         <nav class="flex flex-row items-center justify-around bg-secondary-text rounded-b-3xl w-">
-            <a href="">
-                <img src="{{ asset('icons/SraDelCobre-logo-horizontal-03.svg') }}" alt="Logo"
-                    class="w-[350px] height-[75px]">
+            <a href="{{ route('home') }}">
+                <img src="{{ asset('icons/SraDelCobre-logo-horizontal-03.svg') }}" alt="Sra. del Cobre, funeraria"
+                    class="w-[350px] h-[75px]">
             </a>
             <ul class="flex flex-row gap-4">
-                <li><a href="" class="text-base text-none text-primary-text">Inicio</a></li>
-                <li><a href="" class="text-base text-none text-primary-text">Servicios</a></li>
-                <li><a href="" class="text-base text-none text-primary-text">Paquetes</a></li>
-                <li><a href="" class="text-base text-none text-primary-text">Mascotas</a></li>
-                <li><a href="" class="text-base text-none text-primary-text">Convenios</a></li>
-                <li><a href="" class="text-base text-none text-primary-text">Contacto</a></li>
+                <li><a href="{{ route('home') }}" class="text-base text-none text-primary-text">Inicio</a></li>
+                <li><a href="#" class="text-base text-none text-primary-text">Servicios</a></li>
+                <li><a href="#" class="text-base text-none text-primary-text">Paquetes</a></li>
+                <li><a href="#" class="text-base text-none text-primary-text">Mascotas</a></li>
+                <li><a href="#" class="text-base text-none text-primary-text">Convenios</a></li>
+                <li><a href="#" class="text-base text-none text-primary-text">Contacto</a></li>
             </ul>
             <button
                 class="flex items-center justify-center gap-4 p-4 m-4 text-base cursor-pointer bg-gradient-to-r from-primary to-secondary rounded-xl">
@@ -62,7 +65,7 @@
                         </li>
                     </ul>
                 </nav>
-                <nav aria-label="Enlaces útiles" class="w-full px-8 py-8">
+                <nav aria-label="Nuestros servicios" class="w-full px-8 py-8">
                     <h2 class="py-2 text-2xl font-bold text-primary">Nuestros Servicios</h2>
                     <ul>
                         <li class="pt-1">
@@ -82,22 +85,26 @@
                         </li>
                     </ul>
                 </nav>
-                <nav aria-label="Enlaces útiles" class="w-full px-8 py-8">
+                <nav aria-label="Contacto" class="w-full px-8 py-8">
                     <h2 class="py-2 text-2xl font-bold text-primary">Contacto</h2>
                     <ul>
+                        {{-- Antes el telefono, la ciudad y el dominio eran texto
+                             plano con href="#", es decir, no hacian nada. --}}
                         <li class="pt-1">
-                            <a href="#" class="text-base ">477-412-58-22</a>
+                            <a href="tel:+524774125822" class="text-base">477-412-58-22</a>
                         </li>
                         <li class="pt-1">
-                            <a href="#" class="text-base ">León, Guanajuato</a>
+                            <span class="text-base">León, Guanajuato</span>
                         </li>
                         <li class="pt-1">
-                            <a href="#" class="text-base ">funerariasradelcobre.com.mx</a>
+                            <a href="https://funerariasradelcobre.com.mx" class="text-base"
+                                rel="noopener">funerariasradelcobre.com.mx</a>
                         </li>
                     </ul>
                 </nav>
             </div>
-            <img src="{{ asset('icons/SraDelCobre-logo-horizontal-03.svg') }}" alt="">
+            <img src="{{ asset('icons/SraDelCobre-logo-horizontal-03.svg') }}"
+                alt="Sra. del Cobre, funeraria">
         </section>
     </footer>
 </body>

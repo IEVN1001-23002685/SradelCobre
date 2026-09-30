@@ -12,6 +12,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   tests:
     runs-on: ubuntu-latest
@@ -25,7 +29,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
@@ -33,6 +37,13 @@ jobs:
           php-version: ${{ matrix.php }}
           extensions: dom, curl, libxml, mbstring, zip, pcntl, pdo, sqlite, pdo_sqlite
           coverage: none
+
+      - name: Validar composer.json y composer.lock
+        run: composer validate --strict --no-check-publish
+
+      # Ningun paso revisaba vulnerabilidades de las dependencias de PHP.
+      - name: Auditar dependencias
+        run: composer audit --locked --no-interaction
 
       - name: Install Composer dependencies
         run: composer install --prefer-dist --no-interaction --no-progress
@@ -42,6 +53,10 @@ jobs:
 
       - name: Generate app key
         run: php artisan key:generate
+
+      # El estilo nunca se comprobaba, asi que los desvios llegaban a master.
+      - name: Verificar formato (Pint)
+        run: ./vendor/bin/pint --test
 
       - name: Execute tests
         run: php artisan test

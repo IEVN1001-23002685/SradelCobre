@@ -91,27 +91,27 @@
                 <h3 class="py-3 text-2xl font-semibold">Básico</h3>
                 <ul class="flex flex-col items-start">
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Ataúd de madera sencilla
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Velación 12 horas
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Transporte al cementerio
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Trámites básicos
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Flores naturales
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Registro defunción
                     </li>
                 </ul>
@@ -136,39 +136,39 @@
                 <h3 class="py-3 text-2xl font-semibold">Premium</h3>
                 <ul class="flex flex-col items-start">
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Ataúd de lujo personalizado
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Velación 24 horas
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Sala privada exclusiva
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Transporte especializado
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Trámites completos
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Arreglos florales premium
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Área de descanso familiar
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Servicio de cafetería
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Asesoría jurídica
                     </li>
                 </ul>
@@ -193,27 +193,27 @@
                 <h3 class="py-3 text-2xl font-semibold">Express</h3>
                 <ul class="flex flex-col items-start">
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Servicio inmediato 24/7
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Ataúd estándar disponible
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Velación express 6 horas
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Transporte incluido
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Trámites urgentes
                     </li>
                     <li class="flex items-center justify-center gap-2 py-1 text-lg font-light">
-                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="check">
+                        <img src="{{ asset('icons/check.svg') }}" class="w-8 h-8" alt="">
                         Atención preferencial
                     </li>
                 </ul>
@@ -332,7 +332,7 @@
                 </div>
             </div>
             <div class="relative">
-                <img src="{{ asset('images/funeral-facilities-CbcxMmbv.jpg') }}" alt=""
+                <img src="{{ asset('images/funeral-facilities-CbcxMmbv.jpg') }}" alt="Instalaciones de primera, salas de velacion y areas de descanso"
                     class="w-full rounded-xl">
                 <h3 class="absolute text-xl bottom-20 inset-x-8 text-secondary-text ">Instalaciones de Primera</h3>
                 <p class="absolute text-base inset-x-8 bottom-8 text-secondary-text ">
@@ -365,7 +365,7 @@
             <picture
                 class="relative overflow-hidden transition-all duration-500 shadow-lg group rounded-2xl hover:shadow-2xl hover:scale-105">
                 <img src="{{ asset('images/memorial-flowers-CzOryykX.jpg') }}"
-                    alt="Arreglos florales conmemorativos para servicios funerarios"
+                    alt="Arreglos florales conmemorativos"
                     class="object-cover w-full transition-transform duration-500 h-80 group-hover:scale-110">
                 <div
                     class="absolute inset-0 transition-opacity duration-300 opacity-0 bg-gradient-to-t from-black/60 via-transparent to-transparent group-hover:opacity-100">
@@ -380,7 +380,7 @@
             <picture
                 class="relative overflow-hidden transition-all duration-500 shadow-lg group rounded-2xl hover:shadow-2xl hover:scale-105">
                 <img src="{{ asset('images/hero-funeral-home-BzWvpsNv.jpg') }}"
-                    alt="Arreglos florales conmemorativos para servicios funerarios"
+                    alt="Instalaciones funerarias"
                     class="object-cover w-full transition-transform duration-500 h-80 group-hover:scale-110">
                 <div
                     class="absolute inset-0 transition-opacity duration-300 opacity-0 bg-gradient-to-t from-black/60 via-transparent to-transparent group-hover:opacity-100">
@@ -395,7 +395,7 @@
             <picture
                 class="relative overflow-hidden transition-all duration-500 shadow-lg group rounded-2xl hover:shadow-2xl hover:scale-105">
                 <img src="{{ asset('images/pexels-mateo-servia-1668337269-27849826.jpg') }}"
-                    alt="Arreglos florales conmemorativos para servicios funerarios"
+                    alt="Espacio de paz y reflexión"
                     class="object-cover w-full transition-transform duration-500 h-80 group-hover:scale-110">
                 <div
                     class="absolute inset-0 transition-opacity duration-300 opacity-0 bg-gradient-to-t from-black/60 via-transparent to-transparent group-hover:opacity-100">
@@ -410,7 +410,7 @@
             <picture
                 class="relative overflow-hidden transition-all duration-500 shadow-lg group rounded-2xl hover:shadow-2xl hover:scale-105">
                 <img src="{{ asset('images/photo-1559827260-dc66d52bef19.jpeg') }}"
-                    alt="Arreglos florales conmemorativos para servicios funerarios"
+                    alt="Servicio funerario"
                     class="object-cover w-full transition-transform duration-500 h-80 group-hover:scale-110">
                 <div
                     class="absolute inset-0 transition-opacity duration-300 opacity-0 bg-gradient-to-t from-black/60 via-transparent to-transparent group-hover:opacity-100">
@@ -425,7 +425,7 @@
             <picture
                 class="relative overflow-hidden transition-all duration-500 shadow-lg group rounded-2xl hover:shadow-2xl hover:scale-105">
                 <img src="{{ asset('images/pexels-shvetsa-11368519.jpg') }}"
-                    alt="Arreglos florales conmemorativos para servicios funerarios"
+                    alt="Acompañamiento a la familia"
                     class="object-cover w-full transition-transform duration-500 h-80 group-hover:scale-110">
                 <div
                     class="absolute inset-0 transition-opacity duration-300 opacity-0 bg-gradient-to-t from-black/60 via-transparent to-transparent group-hover:opacity-100">
@@ -440,7 +440,7 @@
             <picture
                 class="relative overflow-hidden transition-all duration-500 shadow-lg group rounded-2xl hover:shadow-2xl hover:scale-105">
                 <img src="{{ asset('images/photo-1517331156700-3c241d2b4d83.jpeg') }}"
-                    alt="Arreglos florales conmemorativos para servicios funerarios"
+                    alt="Ceremonia memorial"
                     class="object-cover w-full transition-transform duration-500 h-80 group-hover:scale-110">
                 <div
                     class="absolute inset-0 transition-opacity duration-300 opacity-0 bg-gradient-to-t from-black/60 via-transparent to-transparent group-hover:opacity-100">
